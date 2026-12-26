@@ -1,0 +1,20 @@
+{
+  "name": "storage_bridge",
+  "package": "storage-bridge",
+  "version": "1.0.0",
+  "title": "مكتبة storage_bridge للغة APL",
+  "description": "مكتبة storage_bridge للغة APL. كلمات عربية للغة APL تلف حزمة storage_bridge.",
+  "entry": "storage_bridge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "storage-bridge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "storage_bridge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-storage_bridge"
+}
