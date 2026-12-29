@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة storage_bridge للغة APL
 
 مكتبة storage_bridge للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `storage_bridge`.
